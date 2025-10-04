@@ -1,0 +1,14 @@
+.section {
+  padding: 1rem;
+  display: grid;
+  place-items: center;
+}
+
+.section-image {
+  max-width: 100%;
+  max-height: 300px;
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
